@@ -74,7 +74,7 @@ class BertClassifier(nn.Module):
         #   必须得到: 返回 [B, 4] float32 logits（不加 Softmax）
         #   边界: 用 pooler_output（而非 last_hidden_state）；ids/mask 均为 int64
         outputs = self.bert(input_ids=input_ids, attention_mask=attention_mask)
-        cls_output = outputs.pooler_output  # [B, 768]
+        cls_output = outputs.pooler_output
         x = self.dropout(cls_output)
         logits = self.classifier(x)
         return logits
