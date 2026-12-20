@@ -1,0 +1,32 @@
+{
+  "题目ID": "V3-261012-B13",
+  "提交编号": "d3f9e2c5-6440-45b6-8622-c9c84e52bb22",
+  "平台": "www.rgznaq.com",
+  "提交时间(UTC)": "2026-12-20T01:01:31.600Z",
+  "评测完成(UTC)": "2026-12-20T01:01:47.416Z",
+  "状态": "completed",
+  "得分": 100,
+  "满分": 100,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "checks.output_shape": 1,
+      "checks.output_match": 1,
+      "checks.attention_shape": 1,
+      "checks.attention_match": 1,
+      "checks.row_sum": 1,
+      "checks_passed": 5,
+      "checks_total": 5,
+      "output_shape.0": 1,
+      "output_shape.1": 10,
+      "output_shape.2": 128,
+      "attention_shape.0": 1,
+      "attention_shape.1": 4,
+      "attention_shape.2": 10,
+      "attention_shape.3": 10
+    },
+    "cleanupStatus": "cleaned"
+  },
+  "记录时间(UTC)": "2026-12-20T01:01:53.900869+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "题目ID": "V3-261012-B08",
+  "提交编号": "39d38c3f-fa42-4063-b5ac-a2f0a7e72643",
+  "平台": "www.rgznaq.com",
+  "提交时间(UTC)": "2026-12-20T00:55:27.261Z",
+  "评测完成(UTC)": "2026-12-20T00:55:41.869Z",
+  "状态": "completed",
+  "得分": 38.04787601033846,
+  "满分": 100,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "per_method.Vanilla.teacher_D_confidence": 0.38,
+      "per_method.Vanilla.student_D_balanced_accuracy": 0.4844,
+      "per_method.Vanilla.diversity_proxy": 0.3635,
+      "per_method.Vanilla.quality": 0.408,
+      "per_method.Label_Smoothing.teacher_D_confidence": 0.3888,
+      "per_method.Label_Smoothing.student_D_balanced_accuracy": 0.5312,
+      "per_method.Label_Smoothing.diversity_proxy": 0.3524,
+      "per_method.Label_Smoothing.quality": 0.4243,
+      "per_method.Gradient_Penalty.teacher_D_confidence": 0.2164,
+      "per_method.Gradient_Penalty.student_D_balanced_accuracy": 0.4648,
+      "per_method.Gradient_Penalty.diversity_proxy": 0.3074,
+      "per_method.Gradient_Penalty.quality": 0.3091,
+      "mean_quality": 0.3805,
+      "gradient_penalty_ok": 1,
+      "gradient_penalty_value": 0.667285
+    },
+    "cleanupStatus": "cleaned"
+  },
+  "记录时间(UTC)": "2026-12-20T00:55:45.167812+00:00"
+}

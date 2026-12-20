@@ -1,0 +1,37 @@
+{
+  "题目ID": "V3-261012-B02",
+  "提交编号": "c47e9e60-c73e-4244-9d3e-ff08d924b660",
+  "平台": "www.rgznaq.com",
+  "提交时间(UTC)": "2026-12-18T12:21:28.202Z",
+  "评测完成(UTC)": "2026-12-18T12:21:45.112Z",
+  "状态": "completed",
+  "得分": 100,
+  "满分": 100,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "checks_passed": 8,
+      "checks_total": 8,
+      "per_activation.Sigmoid.max_err_f": 0,
+      "per_activation.Sigmoid.max_err_g": 0,
+      "per_activation.Sigmoid.pass_f": 1,
+      "per_activation.Sigmoid.pass_g": 1,
+      "per_activation.Tanh.max_err_f": 0,
+      "per_activation.Tanh.max_err_g": 0,
+      "per_activation.Tanh.pass_f": 1,
+      "per_activation.Tanh.pass_g": 1,
+      "per_activation.ReLU.max_err_f": 0,
+      "per_activation.ReLU.max_err_g": 0,
+      "per_activation.ReLU.pass_f": 1,
+      "per_activation.ReLU.pass_g": 1,
+      "per_activation.LeakyReLU.max_err_f": 0,
+      "per_activation.LeakyReLU.max_err_g": 0,
+      "per_activation.LeakyReLU.pass_f": 1,
+      "per_activation.LeakyReLU.pass_g": 1,
+      "tolerance": 0.0001
+    },
+    "cleanupStatus": "cleaned"
+  },
+  "记录时间(UTC)": "2026-12-18T12:21:49.391056+00:00"
+}

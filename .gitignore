@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+实验包/results/
+实验包/data/
+*.local
+.DS_Store
+.idea/
+.vscode/

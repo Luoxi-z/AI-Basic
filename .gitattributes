@@ -1,0 +1,5 @@
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.pth filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+# B17 权重 438MB 不在本地，仓库里只放 LFS 指针文本，不走 LFS filter
+第17题_预训练BERT微调/model.pt -filter -diff -merge text
